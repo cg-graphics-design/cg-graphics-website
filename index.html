@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CG Graphics | Creative Design Studio</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#07172f;color:white;line-height:1.7}
+
+header{
+background:#041329;padding:20px 7%;
+display:flex;justify-content:space-between;
+align-items:center;flex-wrap:wrap;gap:15px;
+border-bottom:1px solid #24476d;
+}
+.logo{font-size:28px;font-weight:bold;color:#38bdf8}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:#38bdf8}
+
+.hero{
+min-height:520px;padding:110px 8%;
+display:flex;align-items:center;
+background:linear-gradient(120deg,#061329,#124b78);
+}
+.hero-content{max-width:750px}
+.hero h1{font-size:clamp(42px,8vw,75px);line-height:1.15}
+.hero h1 span{color:#38bdf8}
+.hero p{font-size:18px;color:#d1e5f7;margin:20px 0}
+.btn{
+display:inline-block;background:#38bdf8;color:#061329;
+padding:12px 24px;border-radius:7px;
+text-decoration:none;font-weight:bold;margin:5px;
+}
+.btn:hover{background:white}
+
+section{padding:75px 8%}
+.heading{text-align:center;font-size:35px;margin-bottom:12px}
+.heading span{color:#38bdf8}
+.subtitle{text-align:center;color:#b8cce0;margin-bottom:40px}
+
+.about{background:#0c2341;text-align:center}
+.about p{max-width:800px;margin:auto;color:#d1e5f7}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+gap:22px;
+}
+.card{
+background:#102b4b;padding:28px 22px;
+border:1px solid #285077;border-radius:12px;
+transition:.3s;
+}
+.card:hover{transform:translateY(-6px);border-color:#38bdf8}
+.card h3{color:#38bdf8;margin:10px 0}
+.card p{color:#cbd5e1;font-size:14px}
+.icon{font-size:38px}
+
+.portfolio{background:#0c2341}
+.portfolio .card{text-align:center;padding:40px 15px}
+
+.contact{text-align:center}
+form{
+max-width:550px;margin:30px auto;
+display:grid;gap:15px;
+}
+input,select,textarea{
+width:100%;padding:14px;
+border:1px solid #315477;border-radius:7px;
+background:#102846;color:white;font-size:15px;
+}
+textarea{min-height:110px;resize:vertical}
+button{
+padding:15px;background:#38bdf8;color:#061329;
+border:0;border-radius:7px;font-size:16px;
+font-weight:bold;cursor:pointer;
+}
+button:hover{background:white}
+
+footer{
+background:#040d1c;text-align:center;
+padding:25px;color:#aebed2;
+}
+footer span{color:#38bdf8}
+
+@media(max-width:600px){
+header{justify-content:center}
+nav{justify-content:center}
+.hero{padding:80px 7%}
+section{padding:55px 7%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">CG GRAPHICS</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<div class="hero-content">
+<h1>CREATIVE<br><span>GRAPHICS</span></h1>
+<p>तुमच्या व्यवसायाला द्या एक नवीन Creative ओळख!</p>
+<p>Professional Graphic Design & Branding Services</p>
+<a class="btn" href="#services">Explore Services</a>
+<a class="btn" href="https://wa.me/918862017720">WhatsApp Order</a>
+</div>
+</div>
+
+<section class="about" id="about">
+<h2 class="heading">ABOUT <span>US</span></h2>
+<p>
+Welcome to CG Graphics!
+आम्ही तुमच्यासाठी आकर्षक, आधुनिक आणि Professional
+Graphic Designs तयार करतो. तुमच्या व्यवसायाला
+वेगळी ओळख मिळवून देण्यासाठी आम्ही विविध
+डिझाइन सेवा उपलब्ध करून देतो.
+</p>
+</section>
+
+<section id="services">
+<h2 class="heading">OUR <span>SERVICES</span></h2>
+<p class="subtitle">आमच्या सर्व डिझाइन सेवा एकाच ठिकाणी</p>
+
+<div class="grid">
+
+<div class="card">
+<div class="icon">🎨</div>
+<h3>Banner Design</h3>
+<p>आकर्षक बॅनर आणि फ्लेक्स डिझाइन.</p>
+</div>
+
+<div class="card">
+<div class="icon">✨</div>
+<h3>Logo Design</h3>
+<p>तुमच्या व्यवसायासाठी युनिक लोगो डिझाइन.</p>
+</div>
+
+<div class="card">
+<div class="icon">🏪</div>
+<h3>Shop Branding</h3>
+<p>शॉप ब्रँडिंग आणि मेन बोर्ड डिझाइन.</p>
+</div>
+
+<div class="card">
+<div class="icon">💼</div>
+<h3>Business Branding</h3>
+<p>व्यवसायासाठी Professional Branding.</p>
+</div>
+
+<div class="card">
+<div class="icon">💍</div>
+<h3>Wedding Design</h3>
+<p>लग्नाचे बॅनर आणि निमंत्रण पत्रिका.</p>
+</div>
+
+<div class="card">
+<div class="icon">🎂</div>
+<h3>Birthday Design</h3>
+<p>वाढदिवसाचे आकर्षक बॅनर आणि पोस्टर.</p>
+</div>
+
+<div class="card">
+<div class="icon">📱</div>
+<h3>Social Media Design</h3>
+<p>Instagram आणि Facebook पोस्ट डिझाइन.</p>
+</div>
+
+<div class="card">
+<div class="icon">🖨️</div>
+<h3>Printing Designs</h3>
+<p>प्रिंटिंगसाठी विविध प्रकारचे ग्राफिक डिझाइन.</p>
+</div>
+
+</div>
+</section>
+
+<section class="portfolio" id="portfolio">
+<h2 class="heading">OUR <span>PORTFOLIO</span></h2>
+<p class="subtitle">आमच्या क्रिएटिव्ह कामांची झलक</p>
+
+<div class="grid">
+<div class="card">
+<div class="icon">🖼️</div>
+<h3>Banner Collection</h3>
+<p>Banner & Flex Designs</p>
+</div>
+
+<div class="card">
+<div class="icon">🔷</div>
+<h3>Logo Collection</h3>
+<p>Creative Logo Designs</p>
+</div>
+
+<div class="card">
+<div class="icon">🏬</div>
+<h3>Shop Collection</h3>
+<p>Shop Board Designs</p>
+</div>
+
+<div class="card">
+<div class="icon">💎</div>
+<h3>Branding Collection</h3>
+<p>Business Branding Designs</p>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<h2 class="heading">CONTACT <span>US</span></h2>
+<p class="subtitle">तुमच्या नवीन डिझाइनसाठी आजच संपर्क करा!</p>
+
+<p>WhatsApp: 8862017720</p>
+
+<a class="btn" href="https://wa.me/918862017720">
+Chat On WhatsApp
+</a>
+
+<h3 style="margin-top:35px;color:#38bdf8">
+Place Your Order
+</h3>
+
+<form id="orderForm">
+<input id="name" type="text" placeholder="तुमचे नाव" required>
+
+<input id="phone" type="tel" placeholder="मोबाईल नंबर" required>
+
+<select id="service" required>
+<option value="">डिझाइन निवडा</option>
+<option>Banner Design</option>
+<option>Flex Design</option>
+<option>Logo Design</option>
+<option>Shop Branding</option>
+<option>Shop Main Board</option>
+<option>Wedding Banner</option>
+<option>Birthday Banner</option>
+<option>Social Media Design</option>
+<option>Other Design</option>
+</select>
+
+<textarea id="details" placeholder="तुमच्या डिझाइनची माहिती लिहा"></textarea>
+
+<button type="submit">Submit Order on WhatsApp</button>
+</form>
+</section>
+
+<footer>
+<h2><span>CG GRAPHICS</span></h2>
+<p>Creative Designs. Powerful Identity.</p>
+<p>© 2026 CG Graphics. All Rights Reserved.</p>
+</footer>
+
+<script>
+document.getElementById("orderForm").addEventListener("submit",function(e){
+e.preventDefault();
+
+const name=document.getElementById("name").value;
+const phone=document.getElementById("phone").value;
+const service=document.getElementById("service").value;
+const details=document.getElementById("details").value;
+
+const message=
+"Hello CG Graphics!%0A"+
+"Name: "+encodeURIComponent(name)+"%0A"+
+"Phone: "+encodeURIComponent(phone)+"%0A"+
+"Service: "+encodeURIComponent(service)+"%0A"+
+"Details: "+encodeURIComponent(details);
+
+window.open("https://wa.me/918862017720?text="+message,"_blank");
+});
+</script>
+
+</body>
+</html>
